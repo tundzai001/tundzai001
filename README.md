@@ -43,11 +43,11 @@ Third Prize — **Promising Digital Technology System**, as a member of the team
       <p><strong>Stack:</strong> Python · FastAPI · SQLAlchemy · JavaScript · Leaflet · Chart.js · Three.js · MQTT · Raspberry Pi</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://cors.aitogy.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:0E7490,55:2563EB,100:7C3AED&text=GNSS%20%E2%80%A2%20RTK%20%E2%80%A2%20CORS&fontColor=F8FAFC&fontSize=22&fontAlignY=42&desc=LIVE%20REFERENCE%20STATION%20NETWORK&descAlignY=72&descSize=13" alt="Aitogy CORS — live GNSS reference station network" /></a>
+      <a href="https://base.aitogy.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:0E7490,55:2563EB,100:7C3AED&text=GNSS%20%E2%80%A2%20RTK%20%E2%80%A2%20CORS&fontColor=F8FAFC&fontSize=22&fontAlignY=42&desc=LIVE%20REFERENCE%20STATION%20NETWORK&descAlignY=72&descSize=13" alt="Aitogy CORS — live GNSS reference station network" /></a>
       <h3>🛰️ Aitogy CORS Control</h3>
       <p>A web platform for exploring and operating a GNSS reference-station network.</p>
       <p>
-        <a href="https://cors.aitogy.com/"><img src="https://img.shields.io/badge/OPEN-LIVE%20PLATFORM-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Aitogy CORS Control" /></a>
+        <a href="https://base.aitogy.com/"><img src="https://img.shields.io/badge/OPEN-LIVE%20PLATFORM-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Aitogy CORS Control" /></a>
         <a href="https://github.com/tundzai001/cors"><img src="https://img.shields.io/badge/SOURCE-GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="CORS project source" /></a>
       </p>
       <ul>
@@ -56,7 +56,7 @@ Third Prize — **Promising Digital Technology System**, as a member of the team
         <li>Delivers RTCM correction streams to RTK rovers and provides developer API documentation.</li>
       </ul>
       <p><strong>Stack:</strong> Python · FastAPI · JavaScript · Leaflet · PostgreSQL · MQTT · NTRIP/RTCM</p>
-      <p><a href="https://cors.aitogy.com/coverage">🗺️ Coverage map</a> &nbsp;·&nbsp; <a href="https://cors.aitogy.com/network-status">📡 Network status</a> &nbsp;·&nbsp; <a href="https://cors.aitogy.com/api/docs">🔌 API docs</a></p>
+      <p><a href="https://base.aitogy.com/coverage">🗺️ Coverage map</a> &nbsp;·&nbsp; <a href="https://base.aitogy.com/network-status">📡 Network status</a> &nbsp;·&nbsp; <a href="https://base.aitogy.com/api/docs">🔌 API docs</a></p>
     </td>
   </tr>
 </table>
